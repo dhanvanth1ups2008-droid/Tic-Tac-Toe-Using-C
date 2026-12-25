@@ -1,0 +1,15 @@
+# Executable files
+*.exe
+*.out
+game
+
+# Object files
+*.o
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
