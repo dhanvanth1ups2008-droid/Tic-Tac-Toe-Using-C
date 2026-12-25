@@ -1,10 +1,8 @@
-# Tic-Tac-Toe-Using-C
-A two-player Tic-Tac-Toe game developed in C using two-dimensional arrays, functions, conditional statements and loops.
 # TIC-TAC-TOE GAME
 ### Using Two-Dimensional Arrays and Functions in C
 
 ## Project Overview
-This project is a simple two-player Tic-Tac-Toe game developed using the C programming language as part of the **26GE005 – Problem Solving Using C** mini project.
+This project is a simple two-player Tic-Tac-Toe game developed using the C programming language as part of the **C mini project**.
 
 The game allows two players to play alternately using a 3×3 grid. It uses a two-dimensional character array to store the board and separate functions to display the board, validate moves and check winning conditions.
 
